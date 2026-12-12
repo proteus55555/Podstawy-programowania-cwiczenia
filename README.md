@@ -1,0 +1,23 @@
+# Codewars — C++ (Ćwiczenia UKW)
+
+Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkiego przypomnienia przed zajęciami i obroną projektu „Koło Fortuny”.
+
+## Lista zadań
+
+| Plik | Zajęcia | Zadanie (Kata) | Poziom | Kluczowy koncept / pułapka |
+|---|---|---|---|---|
+| [`zadanie-01.cpp`](zadanie-01.cpp) | 28.11.2026 | [Keep Hydrated!](https://www.codewars.com/kata/582cb0224e56e068d800003c/train/cpp) | 8 kyu | Niejawna konwersja `double` → `int` (obcięcie ułamka w stronę zera) vs jawne `static_cast<int>` |
+| [`zadanie-02.cpp`](zadanie-02.cpp) | 28.11.2026 | [Sum of positive](https://www.codewars.com/kata/5715eaedb436cf5606000381/train/cpp) | 8 kyu | `const std::vector<int>&` (referencja tylko do odczytu), pętla zakresowa `for (int num : vec)`, pusty wektor = `0` |
+
+---
+
+## Szablon nagłówka do kolejnych plików (kopiuj-wklej)
+
+```cpp
+// Kata: <Nazwa zadania> (<poziom> kyu)
+// Link: <URL z Codewars>
+// Czego uczy: <1 linijka — użyte elementy C++>
+// Uwaga / pułapka: <1 linijka — edge case lub lepszy zapis z Solutions>
+```
+
+> **Tip w VS Code (macOS):** przed commitem wciśnij `Shift + Option + F`, żeby automatycznie wyrównać wcięcia w pliku `.cpp`.

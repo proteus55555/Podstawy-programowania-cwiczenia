@@ -1,0 +1,24 @@
+# Skompilowane binarki i pliki obiektowe (C / C++)
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.dSYM/
+a.out
+build/
+cmake-build-*/
+
+# Zrzuty pamięci i logi debuggera
+core
+vgcore.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Visual Studio Code (lokalne ustawienia indywidualne)
+.vscode/
+*.code-workspace
