@@ -8,8 +8,8 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 |---|---|---|---|---|
 | [`zadanie-01.cpp`](zadanie-01.cpp) | 28.11.2026 | [Keep Hydrated!](https://www.codewars.com/kata/582cb0224e56e068d800003c/train/cpp) | 8 kyu | Niejawna konwersja `double` → `int` (obcięcie ułamka w stronę zera) vs jawne `static_cast<int>` |
 | [`zadanie-02.cpp`](zadanie-02.cpp) | 28.11.2026 | [Sum of positive](https://www.codewars.com/kata/5715eaedb436cf5606000381/train/cpp) | 8 kyu | `const std::vector<int>&` (referencja tylko do odczytu), pętla zakresowa `for (int num : vec)`, pusty wektor = `0` |
-| [`zadanie-03.cpp`](zadanie-03.cpp) | 12.12.2026 | [Rock Paper Scissors!](https://www.codewars.com/kata/5672a98bdbdd995fad00000f/train/cpp) | 8 kyu | Porównywanie `std::string` (`==`), operator `&&`, wczesny `return` (zbędne `else` i nieosiągalne `return ""`) |
-| [`zadanie-04.cpp`](zadanie-04.cpp) | 12.12.2026 | [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/train/cpp) | 8 kyu | Sumowanie dwóch `std::vector<int>` w dwóch pętlach zakresowych (`+=`), obsługa różnych długości / pustych wektorów |
+| [`zadanie-03.cpp`](zadanie-03.cpp) | 28.11.2026 | [Rock Paper Scissors!](https://www.codewars.com/kata/5672a98bdbdd995fad00000f/train/cpp) | 8 kyu | Porównywanie `std::string` (`==`), operator `&&`, wczesny `return` (zbędne `else` i nieosiągalne `return ""`) |
+| [`zadanie-04.cpp`](zadanie-04.cpp) | 28.11.2026 | [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/train/cpp) | 8 kyu | Sumowanie dwóch `std::vector<int>` w dwóch pętlach zakresowych (`+=`), obsługa różnych długości / pustych wektorów |
 | [`zadanie-05.cpp`](zadanie-05.cpp) | 12.12.2026 | [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/train/cpp) | 8 kyu | `input.empty()` → `{}`, zwracanie `{positive, negative}`, `0` pomijane (`x > 0` vs `x < 0`) |
 
 ---
