@@ -11,6 +11,8 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 | [`zadanie-03.cpp`](zadanie-03.cpp) | 28.11.2026 | [Rock Paper Scissors!](https://www.codewars.com/kata/5672a98bdbdd995fad00000f/train/cpp) | 8 kyu | Porównywanie `std::string` (`==`), operator `&&`, wczesny `return` (zbędne `else` i nieosiągalne `return ""`) |
 | [`zadanie-04.cpp`](zadanie-04.cpp) | 28.11.2026 | [Array plus array](https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/train/cpp) | 8 kyu | Sumowanie dwóch `std::vector<int>` w dwóch pętlach zakresowych (`+=`), obsługa różnych długości / pustych wektorów |
 | [`zadanie-05.cpp`](zadanie-05.cpp) | 12.12.2026 | [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/train/cpp) | 8 kyu | `input.empty()` → `{}`, zwracanie `{positive, negative}`, `0` pomijane (`x > 0` vs `x < 0`) |
+| [`zadanie-06.cpp`](zadanie-06.cpp) | 12.12.2026 | [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/train/cpp) | 8 kyu | Pętla `do-while` obsługuje `n == 0` → `{0}`, rozbijanie cyfr przez `n % 10` i `n /= 10` + `push_back` |
+| [`zadanie-07.cpp`](zadanie-07.cpp) | 12.12.2026 | [Sum without highest and lowest number](https://www.codewars.com/kata/576b93db1129fcf2200001e6/train/cpp) | 8 kyu | Jednoprzebiegowe `min`/`max`/`total` (`O(n)`), `numbers.size() < 3` chroni `numbers[0]`, usuwa po 1 kopii duplikatów |
 
 ---
 
