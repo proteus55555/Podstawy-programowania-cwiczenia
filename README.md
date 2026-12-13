@@ -13,6 +13,7 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 | [`zadanie-05.cpp`](zadanie-05.cpp) | 12.12.2026 | [Count of positives / sum of negatives](https://www.codewars.com/kata/576bb71bbbcf0951d5000044/train/cpp) | 8 kyu | `input.empty()` → `{}`, zwracanie `{positive, negative}`, `0` pomijane (`x > 0` vs `x < 0`) |
 | [`zadanie-06.cpp`](zadanie-06.cpp) | 12.12.2026 | [Convert number to reversed array of digits](https://www.codewars.com/kata/5583090cbe83f4fd8c000051/train/cpp) | 8 kyu | Pętla `do-while` obsługuje `n == 0` → `{0}`, rozbijanie cyfr przez `n % 10` i `n /= 10` + `push_back` |
 | [`zadanie-07.cpp`](zadanie-07.cpp) | 12.12.2026 | [Sum without highest and lowest number](https://www.codewars.com/kata/576b93db1129fcf2200001e6/train/cpp) | 8 kyu | Jednoprzebiegowe `min`/`max`/`total` (`O(n)`), `numbers.size() < 3` chroni `numbers[0]`, usuwa po 1 kopii duplikatów |
+| [`zadanie-08.cpp`](zadanie-08.cpp) | 13.12.2026 | [Swap Values](https://www.codewars.com/kata/5388f0e00b24c5635e000fc6/train/cpp) | 8 kyu | Przekazywanie przez referencję (`std::pair<int, int>&`), `std::swap` na `.first` i `.second` (bez `&` zmieniałaby się kopia) |
 
 ---
 
