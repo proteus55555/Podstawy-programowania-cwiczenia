@@ -16,6 +16,7 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 | [`zadanie-08.cpp`](zadanie-08.cpp) | 13.12.2026 | [Swap Values](https://www.codewars.com/kata/5388f0e00b24c5635e000fc6/train/cpp) | 8 kyu | Przekazywanie przez referencję (`std::pair<int, int>&`), `std::swap` na `.first` i `.second` (bez `&` zmieniałaby się kopia) |
 | [`zadanie-09.cpp`](zadanie-09.cpp) | 13.12.2026 | [Quarter of the year](https://www.codewars.com/kata/5ce9c1000bab0b001134f5af/train/cpp) | 8 kyu | Wczesny `return` bez zbędnych `else`, kolejność warunków progowych (`<= 3`, `<= 6`, `<= 9`); skrót: `(month + 2) / 3` |
 | [`zadanie-10.cpp`](zadanie-10.cpp) | 13.12.2026 | [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/train/cpp) | 8 kyu | Średnia w `double` (bez obcinania jak w `int / int`), `size() + 1`, końcowy `if/else` można skrócić do `return yourPoints > average;` |
+| [`zadanie-11.cpp`](zadanie-11.cpp) | 13.12.2026 | [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/train/cpp) | 8 kyu | Iteracja `for (char c : s)`, zakres ASCII `'a'..'z'`, wczesny `return false` (ignoruje spacje, cyfry i znaki specjalne) |
 
 ---
 
