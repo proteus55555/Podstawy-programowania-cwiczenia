@@ -18,6 +18,8 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 | [`zadanie-10.cpp`](zadanie-10.cpp) | 13.12.2026 | [How good are you really?](https://www.codewars.com/kata/5601409514fc93442500010b/train/cpp) | 8 kyu | Średnia w `double` (bez obcinania jak w `int / int`), `size() + 1`, końcowy `if/else` można skrócić do `return yourPoints > average;` |
 | [`zadanie-11.cpp`](zadanie-11.cpp) | 13.12.2026 | [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/train/cpp) | 8 kyu | Iteracja `for (char c : s)`, zakres ASCII `'a'..'z'`, wczesny `return false` (ignoruje spacje, cyfry i znaki specjalne) |
 | [`zadanie-12.cpp`](zadanie-12.cpp) | 19.12.2026 | [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/train/cpp) | 8 kyu | Funkcja z dwoma parametrami `int`, priorytet operatorów (`*` przed `+`), bezpośredni `return position + roll * 2` |
+| [`zadanie-13.cpp`](zadanie-13.cpp) | 19.12.2026 | [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/train/cpp) | 7 kyu | Jednoprzebiegowe dwie flagi `bool` (`O(n)`), pętla od `i = 1` (`size_t` bez underflow), ostre `<`/`>` dopuszczają duplikaty; STL: `std::is_sorted` |
+| [`zadanie-21.cpp`](zadanie-21.cpp) | 19.12.2026 | [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/train/cpp) | 7 kyu | Równoległa iteracja po dwóch `const std::vector<int>&` do `stops`, bieżący stan (`-= a[i]`, `+= b[i]`) i śledzenie maksimum (`std::max`) |
 
 ---
 
