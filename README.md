@@ -19,6 +19,7 @@ Indeks rozwiązanych zadań z Codewars wraz ze skróconymi notatkami do szybkieg
 | [`zadanie-11.cpp`](zadanie-11.cpp) | 13.12.2026 | [Is the string uppercase?](https://www.codewars.com/kata/56cd44e1aa4ac7879200010b/train/cpp) | 8 kyu | Iteracja `for (char c : s)`, zakres ASCII `'a'..'z'`, wczesny `return false` (ignoruje spacje, cyfry i znaki specjalne) |
 | [`zadanie-12.cpp`](zadanie-12.cpp) | 19.12.2026 | [Grasshopper - Terminal game move function](https://www.codewars.com/kata/563a631f7cbbc236cf0000c2/train/cpp) | 8 kyu | Funkcja z dwoma parametrami `int`, priorytet operatorów (`*` przed `+`), bezpośredni `return position + roll * 2` |
 | [`zadanie-13.cpp`](zadanie-13.cpp) | 19.12.2026 | [Sorted? yes? no? how?](https://www.codewars.com/kata/580a4734d6df748060000045/train/cpp) | 7 kyu | Jednoprzebiegowe dwie flagi `bool` (`O(n)`), pętla od `i = 1` (`size_t` bez underflow), ostre `<`/`>` dopuszczają duplikaty; STL: `std::is_sorted` |
+| [`zadanie-14.cpp`](zadanie-14.cpp) | 19.12.2026 | [Anagram Detection](https://www.codewars.com/kata/529eef7a9194e0cbc1000255/train/cpp) | 7 kyu | Modyfikacja w miejscu przez `for (char& c : s)`, `std::tolower` (uwaga na `static_cast<unsigned char>`), `std::sort` (`O(n log n)`) i `test == original` |
 | [`zadanie-21.cpp`](zadanie-21.cpp) | 19.12.2026 | [Tram Capacity](https://www.codewars.com/kata/5b190aa7803388ec97000054/train/cpp) | 7 kyu | Równoległa iteracja po dwóch `const std::vector<int>&` do `stops`, bieżący stan (`-= a[i]`, `+= b[i]`) i śledzenie maksimum (`std::max`) |
 
 ---
